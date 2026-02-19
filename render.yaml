@@ -1,0 +1,29 @@
+services:
+  # Backend Servisi
+  - type: web
+    name: telekomai-backend
+    env: docker
+    rootDir: backend
+    plan: free
+    region: frankfurt
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: DEEPSEEK_API_KEY
+        sync: false
+      - key: PRIMARY_LLM
+        value: groq
+
+  # Frontend Servisi
+  - type: web
+    name: telekomai-frontend
+    env: docker
+    rootDir: frontend
+    plan: free
+    region: frankfurt
+    envVars:
+      - key: BACKEND_URL
+        fromService:
+          type: web
+          name: telekomai-backend
+          property: url
