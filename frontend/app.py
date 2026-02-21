@@ -290,7 +290,7 @@ def main():
         st.subheader("📍 Adres ile Analiz")
         address = st.text_input(
             "Adres girin:",
-            placeholder="Ornek: Aydin Efeler merkez",
+            placeholder="Ornek: Besiktas, Istanbul veya Taksim Meydani",
             key="address_input"
         )
 
@@ -307,9 +307,9 @@ def main():
         st.subheader("🌐 Koordinat ile Analiz")
         col1, col2 = st.columns(2)
         with col1:
-            lat = st.number_input("Enlem (Latitude)", value=37.8480, format="%.4f")
+            lat = st.number_input("Enlem (Latitude)", value=41.0370, format="%.4f")
         with col2:
-            lon = st.number_input("Boylam (Longitude)", value=27.8400, format="%.4f")
+            lon = st.number_input("Boylam (Longitude)", value=28.9850, format="%.4f")
 
         if st.button("🔍 Analiz Et", type="primary", use_container_width=True):
             with st.spinner("Analiz yapiliyor..."):

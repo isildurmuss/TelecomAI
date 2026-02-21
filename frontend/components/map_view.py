@@ -9,8 +9,8 @@ from streamlit_folium import st_folium
 def render_map(data: dict):
     """Analiz sonuçlarını harita üzerinde gösterir"""
 
-    lat = data.get("latitude", 37.8480)
-    lon = data.get("longitude", 27.8400)
+    lat = data.get("latitude", 41.0370)
+    lon = data.get("longitude", 28.9850)
 
     # Harita oluştur
     m = folium.Map(
